@@ -5687,8 +5687,8 @@ no-case@^3.0.4:
     tslib "^2.0.3"
 
 node-forge@^1.2.0:
-  version "1.4.3"
-  resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.4.3.tgz#5dc578529ac8e162f58038c6673337cabfab3277"
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/node-forge/-/node-forge-1.5.0.tgz#327a95429451fbe740c22f6874c195cdad133847"
 
 node-int64@^0.4.0:
   version "0.4.0"
